@@ -1,0 +1,32 @@
+.app {
+  margin-top: 7.5%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 25px;
+}
+
+.kartya {
+    height: 380px;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  padding: 15px;
+  width: 250px;
+  text-align: left;
+  margin: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  background-color: #fff;
+}
+
+.kep {
+  width: 100%;
+  height: 65%;
+  border-radius: 15px;
+}
+
+.adatok {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1;
+  margin-top: 10%;
+}
+
